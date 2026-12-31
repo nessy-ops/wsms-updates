@@ -1,27 +1,11 @@
 {
   "update_available": true,
   "version": "1.2.0",
-<<<<<<< HEAD
   "url": "WsMs_update_1.2.0.zip",
   "sha256": "15a59d5f7f7277729f5b02c3a1f650770211146992a20c2c25f838f0d552f0d4",
   "size_bytes": 60350581,
   "mandatory": false,
   "release_notes": "WsMs update served from GitHub Pages",
-=======
-<<<<<<< HEAD
-  "url": "packages/WsMs_update_1.2.0.zip",
-  "sha256": "3ad3cdde1d5d17269f33630269588ca8ea1234b3dc223d7dd801310b09aba7fc",
-  "size_bytes": 60304918,
-  "mandatory": false,
-  "release_notes": "Test update served from GitHub Pages",
-=======
-  "url": "WsMs_update_1.2.0.zip",
-  "sha256": "15a59d5f7f7277729f5b02c3a1f650770211146992a20c2c25f838f0d552f0d4",
-  "size_bytes": 60350581,
-  "mandatory": false,
-  "release_notes": "WsMs update served from GitHub Pages",
->>>>>>> d820fe1 (Remove old setup, add WsMs_update_1.2.0.exe and update manifest)
->>>>>>> 203cdd3 (Remove old setup, add WsMs_update_1.2.0.exe and update manifest)
   "min_current_version": null,
   "schema_version": 0
 }
